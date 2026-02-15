@@ -12,3 +12,4 @@ Inference script for scoring heat perception. This script loads the HP-BERT mode
 posts for testing.XLSX
 A sample set of 100 Weibo posts (anonymized) with varying levels of heat perception.
 This file is provided as a minimal example to show how to format input texts and how HP-BERT works in practice.
+👉 **[Download HP-BERT Model]:(https://github.com/PinggeHe/HP-BERT/releases/tag/v1.0.0)**
